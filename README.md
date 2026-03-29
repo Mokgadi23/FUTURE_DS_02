@@ -46,3 +46,5 @@ Telco Customer Churn Dataset
 
 ## Conclusion
 This project shows how churn analysis can help businesses reduce customer loss and improve retention using data-driven decisions.
+## Dashboard Preview
+![Dashboard](dashboard_preview.png)
